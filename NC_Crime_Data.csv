@@ -40,11 +40,11 @@ Burlington,0,4,3,29,18,93,4,2026,4,NC,City
 Burlington,0,2,4,39,18,102,14,2026,5,NC,City
 Burlington,0,4,5,23,32,118,14,2026,6,NC,City
 Burlington,0,4,5,29,33,137,11,2026,7,NC,City
-Burlington,0,1,3,42,25,111,11,2026,8,NC,City
+Burlington,0,1,3,42,25,112,11,2026,8,NC,City
 Burlington,1,2,6,33,23,111,12,2026,9,NC,City
-Burlington,1,0,0,27,24,121,14,2026,10,NC,City
-Burlington,0,1,4,31,13,85,20,2026,11,NC,City
-Burlington,0,0,0,0,0,1,0,2026,12,NC,City
+Burlington,1,0,0,27,24,123,14,2026,10,NC,City
+Burlington,0,3,5,35,14,99,20,2026,11,NC,City
+Burlington,0,1,1,5,11,42,3,2026,12,NC,City
 Cary,0,0,1,12,16,93,10,2025,12,NC,City
 Cary,0,2,2,7,9,93,12,2026,1,NC,City
 Cary,0,0,0,6,8,79,3,2026,2,NC,City
@@ -53,11 +53,11 @@ Cary,0,3,0,4,7,130,13,2026,4,NC,City
 Cary,0,4,2,6,12,97,9,2026,5,NC,City
 Cary,0,0,1,5,14,103,10,2026,6,NC,City
 Cary,0,2,0,8,7,100,9,2026,7,NC,City
-Cary,0,0,1,12,9,116,4,2026,8,NC,City
-Cary,0,2,2,7,10,90,5,2026,9,NC,City
+Cary,0,0,1,12,9,116,5,2026,8,NC,City
+Cary,0,2,2,7,10,91,5,2026,9,NC,City
 Cary,0,2,1,8,7,90,6,2026,10,NC,City
-Cary,0,1,1,5,8,69,7,2026,11,NC,City
-Cary,0,0,1,2,1,18,0,2026,12,NC,City
+Cary,0,1,1,5,8,69,8,2026,11,NC,City
+Cary,0,1,1,3,2,27,0,2026,12,NC,City
 Chapel Hill,0,1,1,4,7,65,4,2025,12,NC,City
 Chapel Hill,0,1,0,2,7,71,5,2026,1,NC,City
 Chapel Hill,0,0,1,2,6,62,0,2026,2,NC,City
@@ -78,12 +78,12 @@ Charlotte,8,21,70,308,227,1836,354,2026,3,NC,City
 Charlotte,3,12,58,359,264,1965,325,2026,4,NC,City
 Charlotte,10,16,76,390,275,2021,375,2026,5,NC,City
 Charlotte,7,19,63,467,239,2081,449,2026,6,NC,City
-Charlotte,7,23,77,342,255,2017,340,2026,7,NC,City
-Charlotte,4,27,68,300,223,2030,364,2026,8,NC,City
+Charlotte,7,23,77,342,255,2017,339,2026,7,NC,City
+Charlotte,4,27,68,300,223,2031,364,2026,8,NC,City
 Charlotte,11,15,53,356,246,2036,380,2026,9,NC,City
-Charlotte,13,34,72,286,231,2078,339,2026,10,NC,City
-Charlotte,7,18,65,256,196,1849,294,2026,11,NC,City
-Charlotte,3,8,20,85,69,702,122,2026,12,NC,City
+Charlotte,13,34,72,286,231,2076,339,2026,10,NC,City
+Charlotte,7,18,65,255,194,1844,294,2026,11,NC,City
+Charlotte,3,10,29,136,101,1025,178,2026,12,NC,City
 Concord,0,1,0,10,9,92,15,2025,12,NC,City
 Concord,2,1,1,7,7,79,11,2026,1,NC,City
 Concord,0,4,1,6,9,64,9,2026,2,NC,City
@@ -139,21 +139,23 @@ Fayetteville,0,4,15,73,83,363,72,2026,5,NC,City
 Fayetteville,0,5,8,97,66,350,50,2026,6,NC,City
 Fayetteville,1,1,7,93,51,385,58,2026,7,NC,City
 Fayetteville,0,14,16,86,51,344,44,2026,8,NC,City
-Fayetteville,0,1,16,57,41,364,25,2026,9,NC,City
-Fayetteville,3,2,7,85,35,197,10,2026,10,NC,City
+Fayetteville,0,1,16,57,41,365,25,2026,9,NC,City
+Fayetteville,3,2,7,85,35,200,10,2026,10,NC,City
 Fayetteville,0,0,0,1,0,8,1,2026,11,NC,City
 Fayetteville,0,0,0,1,0,0,0,2026,12,NC,City
 Forsyth,1,0,0,15,9,103,5,2025,12,NC,County
-Forsyth,1,0,2,19,13,98,3,2026,1,NC,County
+Forsyth,1,0,2,20,13,98,3,2026,1,NC,County
 Forsyth,1,3,2,16,14,91,8,2026,2,NC,County
 Forsyth,1,0,1,5,16,85,9,2026,3,NC,County
 Forsyth,0,2,1,15,11,97,14,2026,4,NC,County
-Forsyth,0,1,0,20,20,91,8,2026,5,NC,County
-Forsyth,0,2,1,19,18,102,4,2026,6,NC,County
+Forsyth,1,1,0,20,20,91,8,2026,5,NC,County
+Forsyth,0,2,1,19,19,103,4,2026,6,NC,County
 Forsyth,0,2,1,13,29,104,10,2026,7,NC,County
-Forsyth,0,0,2,21,14,109,5,2026,8,NC,County
-Forsyth,0,0,3,16,13,85,4,2026,9,NC,County
-Forsyth,0,0,0,0,0,6,1,2026,10,NC,County
+Forsyth,0,1,2,21,14,110,5,2026,8,NC,County
+Forsyth,0,0,3,16,13,90,4,2026,9,NC,County
+Forsyth,0,0,1,17,15,86,5,2026,10,NC,County
+Forsyth,0,1,2,12,11,81,10,2026,11,NC,County
+Forsyth,0,0,0,0,0,1,0,2026,12,NC,County
 Gastonia,0,4,7,47,25,173,24,2025,12,NC,City
 Gastonia,0,4,4,46,23,136,13,2026,1,NC,City
 Gastonia,0,2,2,40,30,124,8,2026,2,NC,City
@@ -172,13 +174,13 @@ Greensboro,1,17,23,95,81,357,75,2026,2,NC,City
 Greensboro,1,8,39,158,91,482,99,2026,3,NC,City
 Greensboro,3,9,34,146,86,571,114,2026,4,NC,City
 Greensboro,1,12,46,95,105,533,126,2026,5,NC,City
-Greensboro,2,8,32,125,90,567,134,2026,6,NC,City
-Greensboro,0,13,26,140,114,574,125,2026,7,NC,City
+Greensboro,2,8,32,125,90,568,134,2026,6,NC,City
+Greensboro,0,13,27,140,114,575,125,2026,7,NC,City
 Greensboro,4,10,31,169,129,569,153,2026,8,NC,City
-Greensboro,0,9,22,148,111,501,99,2026,9,NC,City
-Greensboro,1,8,40,134,108,573,97,2026,10,NC,City
-Greensboro,0,6,23,82,108,489,150,2026,11,NC,City
-Greensboro,0,0,13,22,26,90,22,2026,12,NC,City
+Greensboro,0,9,22,148,111,503,99,2026,9,NC,City
+Greensboro,1,8,40,134,109,577,97,2026,10,NC,City
+Greensboro,0,7,23,84,111,507,151,2026,11,NC,City
+Greensboro,0,2,17,36,35,191,32,2026,12,NC,City
 Greenville,2,0,8,32,9,154,5,2025,12,NC,City
 Greenville,1,3,2,32,21,179,9,2026,1,NC,City
 Greenville,1,2,2,23,15,116,11,2026,2,NC,City
@@ -191,7 +193,7 @@ Greenville,0,4,1,30,13,185,7,2026,8,NC,City
 Greenville,0,0,7,28,19,163,5,2026,9,NC,City
 Greenville,0,1,5,34,18,196,12,2026,10,NC,City
 Greenville,1,3,7,13,13,175,8,2026,11,NC,City
-Guilford,0,0,1,16,13,48,11,2025,12,NC,County
+Guilford,0,1,1,16,13,48,11,2025,12,NC,County
 Guilford,0,0,2,20,7,37,5,2026,1,NC,County
 Guilford,0,1,0,5,9,34,13,2026,2,NC,County
 Guilford,1,1,3,7,9,35,11,2026,3,NC,County
@@ -200,8 +202,9 @@ Guilford,0,0,1,29,12,32,11,2026,5,NC,County
 Guilford,0,1,0,10,4,54,16,2026,6,NC,County
 Guilford,0,1,2,21,14,48,10,2026,7,NC,County
 Guilford,0,1,2,15,17,50,8,2026,8,NC,County
-Guilford,0,1,2,17,14,53,9,2026,9,NC,County
-Guilford,0,1,2,16,6,44,12,2026,10,NC,County
+Guilford,0,1,2,17,14,54,9,2026,9,NC,County
+Guilford,0,1,2,16,6,46,11,2026,10,NC,County
+Guilford,0,0,0,18,7,57,12,2026,11,NC,County
 High Point,0,3,6,38,25,135,24,2025,12,NC,City
 High Point,1,1,4,37,33,126,18,2026,1,NC,City
 High Point,0,4,4,31,27,103,9,2026,2,NC,City
@@ -226,7 +229,7 @@ Huntersville,0,0,1,5,3,60,2,2026,8,NC,City
 Huntersville,1,1,1,5,3,31,5,2026,9,NC,City
 Huntersville,0,1,0,5,3,29,4,2026,10,NC,City
 Huntersville,0,0,1,5,7,30,7,2026,11,NC,City
-Huntersville,0,1,0,2,1,12,2,2026,12,NC,City
+Huntersville,0,2,0,3,4,20,3,2026,12,NC,City
 Iredell,0,0,0,5,10,24,2,2025,12,NC,County
 Iredell,0,2,0,12,13,33,6,2026,1,NC,County
 Iredell,0,0,0,7,12,17,0,2026,2,NC,County
@@ -264,10 +267,11 @@ Kannapolis,0,4,0,1,3,50,11,2026,3,NC,City
 Kannapolis,2,0,1,5,1,51,8,2026,4,NC,City
 Kannapolis,0,0,0,6,4,41,4,2026,5,NC,City
 Kannapolis,0,2,2,6,16,65,5,2026,6,NC,City
-Kannapolis,0,4,1,6,9,70,6,2026,7,NC,City
+Kannapolis,0,4,1,6,9,71,6,2026,7,NC,City
 Kannapolis,0,0,0,8,13,63,8,2026,8,NC,City
 Kannapolis,0,3,1,6,8,49,7,2026,9,NC,City
-Kannapolis,0,1,0,7,7,57,19,2026,10,NC,City
+Kannapolis,0,1,0,7,8,61,19,2026,10,NC,City
+Kannapolis,0,0,4,5,14,40,10,2026,11,NC,City
 Mooresville,1,1,2,8,6,69,4,2025,12,NC,City
 Mooresville,0,2,1,3,3,77,0,2026,1,NC,City
 Mooresville,0,2,2,12,6,54,1,2026,2,NC,City
@@ -326,8 +330,8 @@ Rocky Mount,1,3,8,21,26,87,17,2026,6,NC,City
 Rocky Mount,1,3,5,21,21,113,14,2026,7,NC,City
 Rocky Mount,0,2,3,27,31,124,11,2026,8,NC,City
 Rocky Mount,0,3,6,23,39,90,13,2026,9,NC,City
-Rocky Mount,0,0,0,0,1,1,0,2026,10,NC,City
-Rocky Mount,0,0,0,0,0,1,0,2026,11,NC,City
+Rocky Mount,0,3,11,35,36,89,17,2026,10,NC,City
+Rocky Mount,0,0,0,0,1,4,0,2026,11,NC,City
 Union,0,4,0,10,13,46,4,2025,12,NC,County
 Union,0,2,2,8,25,62,5,2026,1,NC,County
 Union,0,4,2,5,10,57,5,2026,2,NC,County

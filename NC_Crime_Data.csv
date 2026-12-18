@@ -1,13 +1,17 @@
 Agency Name,Murder,Rape,Robbery,Aggravated Assault,Burglary,Theft,Motor Vehicle Theft,Year,Month,State,Type
-Apex,0,1,1,3,6,36,1,2025,12,NC,City
-Apex,0,3,0,1,4,35,1,2026,1,NC,City
+Apex,0,1,1,3,6,35,1,2025,12,NC,City
+Apex,0,3,0,1,5,36,1,2026,1,NC,City
 Apex,0,1,1,1,5,33,1,2026,2,NC,City
-Apex,0,2,0,5,4,32,0,2026,3,NC,City
-Apex,0,1,0,3,5,43,2,2026,4,NC,City
+Apex,0,2,0,5,4,30,0,2026,3,NC,City
+Apex,0,1,0,3,5,44,2,2026,4,NC,City
 Apex,0,0,0,2,4,32,4,2026,5,NC,City
-Apex,0,1,0,2,3,41,2,2026,6,NC,City
-Apex,0,0,0,2,6,36,2,2026,7,NC,City
-Apex,0,0,0,0,0,13,0,2026,8,NC,City
+Apex,0,1,0,2,3,44,2,2026,6,NC,City
+Apex,0,2,0,2,6,42,2,2026,7,NC,City
+Apex,0,1,1,4,4,46,0,2026,8,NC,City
+Apex,0,1,0,0,5,31,3,2026,9,NC,City
+Apex,0,2,0,1,3,53,3,2026,10,NC,City
+Apex,0,0,0,2,4,48,0,2026,11,NC,City
+Apex,0,0,0,2,0,9,0,2026,12,NC,City
 Asheville,1,4,8,38,49,252,32,2025,12,NC,City
 Asheville,0,3,3,48,41,219,12,2026,1,NC,City
 Asheville,0,3,8,29,38,201,21,2026,2,NC,City
@@ -57,7 +61,7 @@ Cary,0,0,1,12,9,116,5,2026,8,NC,City
 Cary,0,2,2,7,10,91,5,2026,9,NC,City
 Cary,0,2,1,8,7,90,6,2026,10,NC,City
 Cary,0,1,1,5,8,69,8,2026,11,NC,City
-Cary,0,1,1,3,2,27,0,2026,12,NC,City
+Cary,0,1,1,3,2,29,0,2026,12,NC,City
 Chapel Hill,0,1,1,4,7,65,4,2025,12,NC,City
 Chapel Hill,0,1,0,2,7,71,5,2026,1,NC,City
 Chapel Hill,0,0,1,2,6,62,0,2026,2,NC,City
@@ -81,9 +85,9 @@ Charlotte,7,19,63,467,239,2081,449,2026,6,NC,City
 Charlotte,7,23,77,342,255,2017,339,2026,7,NC,City
 Charlotte,4,27,68,300,223,2031,364,2026,8,NC,City
 Charlotte,11,15,53,356,246,2036,380,2026,9,NC,City
-Charlotte,13,34,72,286,231,2076,339,2026,10,NC,City
+Charlotte,13,34,71,286,231,2076,339,2026,10,NC,City
 Charlotte,7,18,65,255,194,1844,294,2026,11,NC,City
-Charlotte,3,10,29,136,101,1025,178,2026,12,NC,City
+Charlotte,3,10,35,141,115,1099,191,2026,12,NC,City
 Concord,0,1,0,10,9,92,15,2025,12,NC,City
 Concord,2,1,1,7,7,79,11,2026,1,NC,City
 Concord,0,4,1,6,9,64,9,2026,2,NC,City
@@ -141,7 +145,7 @@ Fayetteville,1,1,7,93,51,385,58,2026,7,NC,City
 Fayetteville,0,14,16,86,51,344,44,2026,8,NC,City
 Fayetteville,0,1,16,57,41,365,25,2026,9,NC,City
 Fayetteville,3,2,7,85,35,200,10,2026,10,NC,City
-Fayetteville,0,0,0,1,0,8,1,2026,11,NC,City
+Fayetteville,0,0,0,1,0,8,2,2026,11,NC,City
 Fayetteville,0,0,0,1,0,0,0,2026,12,NC,City
 Forsyth,1,0,0,15,9,103,5,2025,12,NC,County
 Forsyth,1,0,2,20,13,98,3,2026,1,NC,County
@@ -177,10 +181,10 @@ Greensboro,1,12,46,95,105,533,126,2026,5,NC,City
 Greensboro,2,8,32,125,90,568,134,2026,6,NC,City
 Greensboro,0,13,27,140,114,575,125,2026,7,NC,City
 Greensboro,4,10,31,169,129,569,153,2026,8,NC,City
-Greensboro,0,9,22,148,111,503,99,2026,9,NC,City
-Greensboro,1,8,40,134,109,577,97,2026,10,NC,City
-Greensboro,0,7,23,84,111,507,151,2026,11,NC,City
-Greensboro,0,2,17,36,35,191,32,2026,12,NC,City
+Greensboro,0,9,22,148,111,503,100,2026,9,NC,City
+Greensboro,1,8,40,135,109,577,97,2026,10,NC,City
+Greensboro,0,7,23,85,111,507,151,2026,11,NC,City
+Greensboro,0,2,18,37,36,202,32,2026,12,NC,City
 Greenville,2,0,8,32,9,154,5,2025,12,NC,City
 Greenville,1,3,2,32,21,179,9,2026,1,NC,City
 Greenville,1,2,2,23,15,116,11,2026,2,NC,City
@@ -229,7 +233,7 @@ Huntersville,0,0,1,5,3,60,2,2026,8,NC,City
 Huntersville,1,1,1,5,3,31,5,2026,9,NC,City
 Huntersville,0,1,0,5,3,29,4,2026,10,NC,City
 Huntersville,0,0,1,5,7,30,7,2026,11,NC,City
-Huntersville,0,2,0,3,4,20,3,2026,12,NC,City
+Huntersville,0,1,0,3,4,21,3,2026,12,NC,City
 Iredell,0,0,0,5,10,24,2,2025,12,NC,County
 Iredell,0,2,0,12,13,33,6,2026,1,NC,County
 Iredell,0,0,0,7,12,17,0,2026,2,NC,County

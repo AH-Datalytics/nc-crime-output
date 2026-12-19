@@ -52,7 +52,7 @@ Burlington,0,1,1,5,11,42,3,2026,12,NC,City
 Cary,0,0,1,12,16,93,10,2025,12,NC,City
 Cary,0,2,2,7,9,93,12,2026,1,NC,City
 Cary,0,0,0,6,8,79,3,2026,2,NC,City
-Cary,0,1,3,7,11,91,4,2026,3,NC,City
+Cary,0,1,3,7,11,92,4,2026,3,NC,City
 Cary,0,3,0,4,7,130,13,2026,4,NC,City
 Cary,0,4,2,6,12,97,9,2026,5,NC,City
 Cary,0,0,1,5,14,103,10,2026,6,NC,City
@@ -61,7 +61,7 @@ Cary,0,0,1,12,9,116,5,2026,8,NC,City
 Cary,0,2,2,7,10,91,5,2026,9,NC,City
 Cary,0,2,1,8,7,90,6,2026,10,NC,City
 Cary,0,1,1,5,8,69,8,2026,11,NC,City
-Cary,0,1,1,3,2,29,0,2026,12,NC,City
+Cary,0,1,1,3,5,36,1,2026,12,NC,City
 Chapel Hill,0,1,1,4,7,65,4,2025,12,NC,City
 Chapel Hill,0,1,0,2,7,71,5,2026,1,NC,City
 Chapel Hill,0,0,1,2,6,62,0,2026,2,NC,City
@@ -87,7 +87,7 @@ Charlotte,4,27,68,300,223,2031,364,2026,8,NC,City
 Charlotte,11,15,53,356,246,2036,380,2026,9,NC,City
 Charlotte,13,34,71,286,231,2076,339,2026,10,NC,City
 Charlotte,7,18,65,255,194,1844,294,2026,11,NC,City
-Charlotte,3,10,35,141,115,1099,191,2026,12,NC,City
+Charlotte,3,12,35,148,120,1166,208,2026,12,NC,City
 Concord,0,1,0,10,9,92,15,2025,12,NC,City
 Concord,2,1,1,7,7,79,11,2026,1,NC,City
 Concord,0,4,1,6,9,64,9,2026,2,NC,City
@@ -175,16 +175,16 @@ Gastonia,0,3,4,53,25,107,14,2026,11,NC,City
 Greensboro,5,7,40,113,94,558,130,2025,12,NC,City
 Greensboro,1,2,4,33,12,58,13,2026,1,NC,City
 Greensboro,1,17,23,95,81,357,75,2026,2,NC,City
-Greensboro,1,8,39,158,91,482,99,2026,3,NC,City
+Greensboro,1,8,39,158,92,482,99,2026,3,NC,City
 Greensboro,3,9,34,146,86,571,114,2026,4,NC,City
 Greensboro,1,12,46,95,105,533,126,2026,5,NC,City
 Greensboro,2,8,32,125,90,568,134,2026,6,NC,City
 Greensboro,0,13,27,140,114,575,125,2026,7,NC,City
-Greensboro,4,10,31,169,129,569,153,2026,8,NC,City
-Greensboro,0,9,22,148,111,503,100,2026,9,NC,City
-Greensboro,1,8,40,135,109,577,97,2026,10,NC,City
-Greensboro,0,7,23,85,111,507,151,2026,11,NC,City
-Greensboro,0,2,18,37,36,202,32,2026,12,NC,City
+Greensboro,4,10,31,169,131,569,153,2026,8,NC,City
+Greensboro,1,9,22,148,111,503,100,2026,9,NC,City
+Greensboro,1,8,40,135,109,576,97,2026,10,NC,City
+Greensboro,0,8,23,85,112,509,151,2026,11,NC,City
+Greensboro,0,2,18,41,39,226,35,2026,12,NC,City
 Greenville,2,0,8,32,9,154,5,2025,12,NC,City
 Greenville,1,3,2,32,21,179,9,2026,1,NC,City
 Greenville,1,2,2,23,15,116,11,2026,2,NC,City
@@ -212,15 +212,15 @@ Guilford,0,0,0,18,7,57,12,2026,11,NC,County
 High Point,0,3,6,38,25,135,24,2025,12,NC,City
 High Point,1,1,4,37,33,126,18,2026,1,NC,City
 High Point,0,4,4,31,27,103,9,2026,2,NC,City
-High Point,2,0,3,37,24,114,17,2026,3,NC,City
-High Point,3,1,2,20,27,133,32,2026,4,NC,City
+High Point,2,0,3,37,24,115,17,2026,3,NC,City
+High Point,3,1,2,20,27,135,32,2026,4,NC,City
 High Point,2,2,4,62,29,153,33,2026,5,NC,City
-High Point,1,1,6,60,33,138,35,2026,6,NC,City
-High Point,1,3,4,59,20,170,31,2026,7,NC,City
+High Point,1,1,6,59,33,139,35,2026,6,NC,City
+High Point,1,3,4,59,20,171,32,2026,7,NC,City
 High Point,0,5,9,31,29,122,69,2026,8,NC,City
-High Point,0,0,6,48,25,138,25,2026,9,NC,City
-High Point,0,0,8,50,26,119,21,2026,10,NC,City
-High Point,0,0,0,0,0,0,1,2026,11,NC,City
+High Point,0,0,6,48,25,141,26,2026,9,NC,City
+High Point,0,0,8,51,26,129,21,2026,10,NC,City
+High Point,1,2,6,20,16,149,47,2026,11,NC,City
 Huntersville,0,1,2,1,10,58,9,2025,12,NC,City
 Huntersville,0,0,1,3,2,38,4,2026,1,NC,City
 Huntersville,0,1,0,7,5,27,6,2026,2,NC,City
@@ -233,7 +233,7 @@ Huntersville,0,0,1,5,3,60,2,2026,8,NC,City
 Huntersville,1,1,1,5,3,31,5,2026,9,NC,City
 Huntersville,0,1,0,5,3,29,4,2026,10,NC,City
 Huntersville,0,0,1,5,7,30,7,2026,11,NC,City
-Huntersville,0,1,0,3,4,21,3,2026,12,NC,City
+Huntersville,0,1,0,3,4,22,3,2026,12,NC,City
 Iredell,0,0,0,5,10,24,2,2025,12,NC,County
 Iredell,0,2,0,12,13,33,6,2026,1,NC,County
 Iredell,0,0,0,7,12,17,0,2026,2,NC,County

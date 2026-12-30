@@ -80,14 +80,14 @@ Charlotte,7,17,68,291,272,2030,366,2026,1,NC,City
 Charlotte,7,15,49,267,202,1599,304,2026,2,NC,City
 Charlotte,8,21,70,308,227,1836,354,2026,3,NC,City
 Charlotte,3,13,58,359,264,1965,325,2026,4,NC,City
-Charlotte,10,16,76,390,275,2021,375,2026,5,NC,City
+Charlotte,10,16,76,390,275,2020,374,2026,5,NC,City
 Charlotte,7,19,63,467,239,2081,449,2026,6,NC,City
 Charlotte,7,23,77,342,255,2017,339,2026,7,NC,City
 Charlotte,4,27,68,300,223,2031,364,2026,8,NC,City
-Charlotte,11,15,53,356,246,2036,380,2026,9,NC,City
-Charlotte,12,34,71,286,231,2076,339,2026,10,NC,City
-Charlotte,7,18,65,255,195,1843,294,2026,11,NC,City
-Charlotte,3,12,37,153,126,1220,215,2026,12,NC,City
+Charlotte,11,15,53,356,246,2040,380,2026,9,NC,City
+Charlotte,12,34,71,287,231,2077,339,2026,10,NC,City
+Charlotte,7,18,65,255,194,1843,293,2026,11,NC,City
+Charlotte,4,15,54,305,174,1797,344,2026,12,NC,City
 Concord,0,1,0,10,9,92,15,2025,12,NC,City
 Concord,2,1,1,7,7,79,11,2026,1,NC,City
 Concord,0,4,1,6,9,64,9,2026,2,NC,City
@@ -183,9 +183,9 @@ Greensboro,2,8,32,126,90,568,134,2026,6,NC,City
 Greensboro,0,13,27,140,114,575,125,2026,7,NC,City
 Greensboro,4,10,31,169,131,569,153,2026,8,NC,City
 Greensboro,1,9,22,148,111,503,100,2026,9,NC,City
-Greensboro,1,9,40,135,113,575,98,2026,10,NC,City
-Greensboro,0,8,23,89,113,515,152,2026,11,NC,City
-Greensboro,0,3,22,76,68,363,64,2026,12,NC,City
+Greensboro,1,9,40,135,113,575,99,2026,10,NC,City
+Greensboro,0,8,23,89,113,517,152,2026,11,NC,City
+Greensboro,0,3,22,77,69,397,65,2026,12,NC,City
 Greenville,2,0,8,32,9,154,5,2025,12,NC,City
 Greenville,1,3,2,32,21,179,9,2026,1,NC,City
 Greenville,1,2,2,23,15,116,11,2026,2,NC,City
@@ -234,7 +234,7 @@ Huntersville,0,0,1,5,3,60,2,2026,8,NC,City
 Huntersville,1,1,1,5,3,31,5,2026,9,NC,City
 Huntersville,0,1,0,5,3,29,4,2026,10,NC,City
 Huntersville,0,0,1,5,7,30,7,2026,11,NC,City
-Huntersville,0,1,0,3,5,23,3,2026,12,NC,City
+Huntersville,0,2,1,6,7,34,3,2026,12,NC,City
 Iredell,0,0,0,5,10,24,2,2025,12,NC,County
 Iredell,0,2,0,12,13,33,6,2026,1,NC,County
 Iredell,0,0,0,7,12,17,0,2026,2,NC,County
@@ -292,6 +292,7 @@ Mooresville,0,3,1,11,3,55,3,2026,7,NC,City
 Mooresville,0,0,0,3,14,70,3,2026,8,NC,City
 Mooresville,0,2,2,1,5,56,1,2026,9,NC,City
 Mooresville,0,1,1,4,6,41,1,2026,10,NC,City
+Mooresville,0,0,0,0,0,1,0,2026,12,NC,City
 New Hanover,0,2,3,8,10,80,5,2025,12,NC,County
 New Hanover,0,6,1,3,10,85,1,2026,1,NC,County
 New Hanover,0,3,4,7,8,75,4,2026,2,NC,County
